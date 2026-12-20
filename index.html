@@ -1,0 +1,743 @@
+<!doctype html>
+<html lang="ro" class="no-js">
+<head>
+<script>document.documentElement.className="js"</script>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>MVM Barbershop — Specialiști în forma feței · Titan, București</title>
+<meta name="description" content="MVM Barbershop, Titan, București: specialiști în forma feței. Citim forma feței înainte de foarfecă. 4,99 din 874 de recenzii pe Mero. Str. Liviu Rebreanu 29A, Sector 3.">
+<meta name="theme-color" content="#f4f0e6">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=GFS+Didot&family=Jost:wght@400;500&display=swap" rel="stylesheet">
+<link rel="preload" as="image" href="frames/f001.webp">
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "HairSalon",
+  "name": "MVM Barbershop",
+  "legalName": "MVM 1 S.R.L.",
+  "description": "Frizerie în Titan, București. Specialiști în forma feței.",
+  "image": "img/3.jpg",
+  "priceRange": "40–80 lei",
+  "founder": { "@type": "Person", "name": "Matei Vasile" },
+  "address": {
+    "@type": "PostalAddress",
+    "streetAddress": "Str. Liviu Rebreanu 29A",
+    "addressLocality": "București",
+    "addressRegion": "Sector 3",
+    "addressCountry": "RO"
+  },
+  "hasMap": "https://maps.google.com/?q=Str.+Liviu+Rebreanu+29A+Bucuresti",
+  "sameAs": ["https://mero.ro/p/mvm-barbershop"],
+  "aggregateRating": {
+    "@type": "AggregateRating",
+    "ratingValue": "4.99",
+    "bestRating": "5",
+    "reviewCount": "874"
+  },
+  "openingHoursSpecification": [
+    { "@type": "OpeningHoursSpecification", "dayOfWeek": ["Monday", "Friday"], "opens": "10:30", "closes": "20:30" },
+    { "@type": "OpeningHoursSpecification", "dayOfWeek": ["Tuesday", "Wednesday", "Thursday"], "opens": "10:30", "closes": "22:00" },
+    { "@type": "OpeningHoursSpecification", "dayOfWeek": "Saturday", "opens": "12:30", "closes": "19:30" },
+    { "@type": "OpeningHoursSpecification", "dayOfWeek": "Sunday", "opens": "12:30", "closes": "18:30" }
+  ]
+}
+</script>
+
+<style>
+:root{
+  --paper:#f4f0e6;
+  --ink:#111111;
+  --cognac:#9a5b34;
+  --pad:clamp(20px,3.4vw,48px);
+  --didot:"GFS Didot",Didot,"Bodoni 72","Bodoni MT",serif;
+  --jost:"Jost",system-ui,sans-serif;
+  --hair:1px solid currentColor;
+}
+*,*::before,*::after{box-sizing:border-box;margin:0;padding:0}
+html{-webkit-text-size-adjust:100%;text-size-adjust:100%;background:var(--paper)}
+@media (prefers-reduced-motion:no-preference){html{scroll-behavior:smooth}}
+body{
+  background:var(--paper);color:var(--ink);
+  font-family:var(--jost);font-weight:400;font-size:16px;line-height:1.55;
+  overflow-x:clip;
+  -webkit-font-smoothing:antialiased;text-rendering:optimizeLegibility;
+}
+img,svg{display:block;max-width:100%}
+a{color:inherit;text-decoration:none}
+ul,ol{list-style:none}
+h1,h2,h3{font-weight:400}
+:focus{outline:none}
+:focus-visible{outline:2px solid var(--cognac);outline-offset:4px}
+.photo{filter:sepia(.14) saturate(1.04) contrast(1.02) brightness(1.01)}
+.serif{font-family:var(--didot);font-weight:400}
+.caps{font-family:var(--jost);font-weight:500;font-size:11px;line-height:1.4;letter-spacing:.2em;text-transform:uppercase}
+.vh{position:absolute!important;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);clip-path:inset(50%);white-space:nowrap}
+.skip{position:absolute;left:var(--pad);top:-60px;z-index:100;background:var(--paper);color:var(--ink);padding:10px 14px}
+.skip:focus-visible{top:12px}
+
+/* ---------- 01 logo (svg) ---------- */
+.logo{display:block;width:100%;height:auto;color:currentColor}
+
+/* ---------- header over cover ---------- */
+.top{
+  position:absolute;left:0;right:0;top:0;z-index:5;
+  display:flex;justify-content:space-between;align-items:center;
+  padding:22px var(--pad);color:var(--paper);
+}
+.top .brand{display:block;width:78px}
+.top .book{padding:6px 0;border-bottom:1px solid transparent;transition:border-color .3s}
+.top .book:hover{border-color:currentColor}
+.top :focus-visible,.cover :focus-visible{outline-color:var(--paper)}
+
+/* ---------- 02 cover: rotating chair, scrubbed by scroll ---------- */
+.cover{position:relative;height:100vh;height:100svh;min-height:560px;overflow:hidden;color:var(--paper);background:#16110d}
+.chair-canvas,.chair-poster{position:absolute;inset:0;width:100%;height:100%;display:block}
+.chair-poster{object-fit:cover;object-position:50% 60%}
+.cover::after{
+  content:"";position:absolute;inset:0;pointer-events:none;z-index:1;
+  background:linear-gradient(180deg,rgba(17,17,17,.62) 0%,rgba(17,17,17,.2) 30%,rgba(17,17,17,0) 52%,rgba(17,17,17,.45) 100%);
+}
+.cover-text{position:absolute;left:0;right:0;top:clamp(74px,10svh,120px);z-index:2;padding:0 var(--pad);text-align:center}
+.cover h1{
+  font-family:var(--didot);font-size:clamp(1.9rem,6vw,3.1rem);line-height:1.05;letter-spacing:-.012em;text-wrap:balance;
+}
+.cover h1 span{display:block}
+.cover .kicker{margin-top:1.1em;font-size:11px;letter-spacing:.26em}
+.cover-cta{
+  position:absolute;left:50%;bottom:clamp(28px,7svh,64px);z-index:2;transform:translateX(-50%);
+  border:1px solid rgba(244,240,230,.85);padding:.95em 2.6em;white-space:nowrap;
+  transition:background-color .3s,color .3s;
+}
+.cover-cta:hover{background:var(--paper);color:var(--ink)}
+.chair-cue{position:absolute;left:50%;bottom:clamp(28px,7svh,64px);z-index:2;transform:translateX(-50%);font-size:11px;letter-spacing:.3em;opacity:.8}
+/* before JS runs (and without JS): everything visible, last frame as a still */
+.js .chair-poster{display:none}
+.no-js .chair-cue,.no-anim .chair-cue{display:none}
+
+/* ---------- 03 band ---------- */
+.band{height:40px;background:var(--ink);color:var(--paper);overflow:hidden;display:flex;align-items:center}
+.band-track{display:flex;width:max-content;animation:marquee 58s linear infinite}
+.band-track span{white-space:nowrap;font-weight:500;font-size:11px;line-height:1;letter-spacing:.16em;text-transform:uppercase;padding-right:.6em}
+@keyframes marquee{to{transform:translateX(-50%)}}
+
+/* ---------- 08 giant CTA ---------- */
+.cta{padding:clamp(36px,6vw,88px) var(--pad) clamp(28px,4.5vw,64px);container-type:inline-size}
+.cta-meta{display:flex;justify-content:space-between;gap:1rem;margin-bottom:clamp(6px,1vw,14px)}
+.cta-link{
+  display:inline-block;white-space:nowrap;
+  font-family:var(--didot);font-weight:400;line-height:1.18;letter-spacing:-.012em;
+  font-size:calc((100vw - 2 * var(--pad)) / 11.2);
+  font-size:calc(100cqi / 10.9);
+  padding-top:.04em;
+  color:var(--ink);
+  background-image:linear-gradient(var(--cognac),var(--cognac)),linear-gradient(var(--ink),var(--ink));
+  background-repeat:no-repeat;
+  background-size:0% 100%,100% 100%;
+  -webkit-background-clip:text;background-clip:text;
+  -webkit-text-fill-color:transparent;
+  transition:background-size .9s cubic-bezier(.65,0,.25,1);
+}
+.cta-link:hover,.cta-link:focus-visible,.cta-link:active,.cta-link.is-filled{background-size:100% 100%,100% 100%}
+.cta-link:focus-visible{outline-offset:6px}
+
+/* ---------- 04 forma fetei (Smithsonian contents) ---------- */
+.toc{padding:clamp(56px,8vw,120px) var(--pad) clamp(24px,3vw,44px)}
+.toc-head{display:grid;gap:18px;margin-bottom:clamp(28px,4vw,48px)}
+.toc-left{display:grid;gap:14px}
+.toc-mast{font-family:var(--didot);font-size:clamp(1.6rem,2.6vw,2.4rem);line-height:1}
+.toc-date{border-top:var(--hair);border-bottom:var(--hair);padding:9px 0;font-size:13px;letter-spacing:.06em;text-transform:uppercase;font-weight:500}
+.toc-date b{font-weight:400;text-transform:none;letter-spacing:0}
+.toc h2{font-family:var(--didot);font-size:clamp(2.4rem,6.2vw,5.6rem);line-height:.98;letter-spacing:-.015em;text-wrap:balance}
+.toc-grid{display:grid;gap:28px}
+.toc-photo{position:relative;margin:0}
+.toc-photo img{width:100%;aspect-ratio:9/10;object-fit:cover;object-position:50% 45%}
+.toc-num{
+  position:absolute;top:.06em;right:.12em;color:var(--paper);
+  font-family:var(--didot);font-size:clamp(7rem,22vw,15rem);line-height:.82;letter-spacing:-.04em;
+  pointer-events:none;
+}
+.toc-lead h3{font-weight:500;font-size:clamp(1.3rem,1.8vw,1.6rem);line-height:1.15}
+.toc-lead p{margin-top:.45em;font-size:clamp(1.02rem,1.25vw,1.18rem);line-height:1.38;max-width:30ch}
+.toc-lead .caps{margin-top:.9em;font-size:10.5px}
+.toc-index{margin-top:18px;border-top:4px solid var(--ink)}
+.toc-index-wrap{border-left:var(--hair);padding-left:14px}
+.toc-index li{display:grid;grid-template-columns:1fr auto;column-gap:1rem;padding:8px 0 9px;border-bottom:var(--hair)}
+.toc-index strong{font-weight:500;font-size:15px}
+.toc-index .n{font-weight:500;font-size:15px;font-variant-numeric:tabular-nums}
+.toc-index span.d{grid-column:1 / -1;font-size:14px;line-height:1.35;color:#3a3530}
+.toc-cols{display:grid;margin-top:clamp(36px,5vw,64px);border-top:var(--hair)}
+.toc-col{padding:18px 0 22px;border-bottom:var(--hair)}
+.toc-col .big{font-family:var(--didot);font-size:clamp(3.4rem,5.4vw,4.8rem);line-height:.9;letter-spacing:-.03em;margin-bottom:.22em}
+.toc-col h3{font-weight:500;font-size:1.18rem;line-height:1.15;margin-bottom:.35em}
+.toc-col p{font-size:15px;line-height:1.42}
+.toc-col .caps{margin-top:.9em;font-size:10px}
+.toc-cap{font-size:13px;line-height:1.35;align-self:end;order:5}
+.toc-cap b{display:block;font-weight:500}
+
+/* ---------- 05 prices (La Baracchina) ---------- */
+.menu{position:relative;padding:clamp(28px,3.5vw,52px) var(--pad) clamp(72px,9vw,128px);overflow:hidden}
+.menu-heads{text-align:right;font-family:var(--didot);font-size:clamp(2.2rem,4.6vw,4.2rem);line-height:1.05;margin-bottom:clamp(44px,6vw,72px)}
+.menu-heads span{display:block}
+.menu-heads span + span{margin-right:clamp(1.4rem,9vw,9rem);margin-top:.5em}
+.menu-col{position:relative;z-index:1;margin-left:auto;max-width:25rem;padding-right:34px;text-align:right}
+.menu-rule{height:1px;background:var(--ink);margin-left:calc(-100vw);margin-right:-34px}
+.menu-mark{font-weight:500;font-size:15px;letter-spacing:.42em;text-transform:uppercase;padding:24px 0 22px;margin-right:-.42em}
+.menu-note{font-size:13px;margin:22px 0 0}
+.menu-list{margin-top:clamp(36px,4vw,52px);display:grid;gap:clamp(30px,3.4vw,42px)}
+.menu-list .name{display:block;font-size:19px;line-height:1.25}
+.menu-list .det{display:block;font-size:14px;line-height:1.4;color:#5a534b;margin-top:3px}
+.menu-list .tp{display:block;font-size:17px;font-weight:500;margin-top:6px;font-variant-numeric:tabular-nums;letter-spacing:.02em}
+.menu-side{
+  position:absolute;right:0;top:0;bottom:0;
+  writing-mode:vertical-rl;transform:rotate(180deg);
+  font-size:12px;letter-spacing:.06em;color:#3a3530;white-space:nowrap;text-align:left;
+}
+.menu-pattern{position:relative;z-index:0;width:100%;height:clamp(160px,24vw,300px);margin-top:clamp(48px,6vw,80px);color:var(--ink)}
+.menu-pattern svg{width:100%;height:100%}
+
+/* ---------- 06 team (Grazia Hommes spread) ---------- */
+.team{display:grid;border-top:1px solid rgba(17,17,17,.12)}
+.spread-photo{position:relative;margin:0;aspect-ratio:4/5;overflow:hidden;color:var(--paper);background:#1a1511}
+.spread-photo img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:45% 22%}
+.spread-photo::after{content:"";position:absolute;inset:45% 0 0;background:linear-gradient(180deg,rgba(17,17,17,0),rgba(17,17,17,.62))}
+.spread-title{position:absolute;left:var(--pad);right:var(--pad);bottom:clamp(26px,4vw,52px);z-index:2}
+.spread-title .nm{font-family:var(--didot);text-transform:uppercase;line-height:.84;letter-spacing:-.01em}
+.spread-title .nm span{display:block;font-size:clamp(2.6rem,7.4vw,5.6rem)}
+.spread-title .nm span + span{font-size:clamp(4rem,12.4vw,9.6rem)}
+.spread-title .caps{margin-bottom:14px}
+.spread-title .lines{margin-top:14px;font-size:14px;line-height:1.45}
+.spread-cap{position:absolute;right:var(--pad);bottom:clamp(26px,4vw,52px);z-index:2;font-size:11px;line-height:1.3;max-width:9em;text-align:right;opacity:.85;display:none}
+.spread-text{padding:clamp(36px,5vw,72px) var(--pad) clamp(48px,6vw,88px)}
+.run{text-align:right;margin-bottom:clamp(36px,4.5vw,64px)}
+.run em{font-style:normal;color:var(--cognac)}
+.bar{width:clamp(88px,9vw,132px);height:14px;background:var(--cognac);margin-bottom:22px}
+.stand{font-weight:500;font-size:clamp(1.3rem,2vw,1.8rem);line-height:1.22;letter-spacing:-.005em;max-width:24ch}
+.byline{margin-top:14px;font-size:12px;color:#4a443d}
+.spread-cols{display:grid;gap:34px;margin-top:clamp(36px,4vw,56px)}
+.subhead{font-weight:500;font-size:11px;letter-spacing:.14em;text-transform:uppercase;margin-bottom:16px}
+.barber + .barber{margin-top:28px;padding-top:24px;border-top:1px solid rgba(17,17,17,.18)}
+.barber h3{font-family:var(--didot);font-size:clamp(1.9rem,2.6vw,2.5rem);line-height:1}
+.barber p{font-size:14px;line-height:1.5;margin-top:8px}
+.more{font-family:var(--didot);font-size:clamp(1.5rem,2vw,1.9rem);line-height:1.12;margin-top:30px}
+.drop{font-size:15px;line-height:1.55}
+.drop::first-letter{font-family:var(--didot);float:left;font-size:4.6em;line-height:.8;padding:.06em .08em 0 0}
+
+/* ---------- 07 reviews (Nylon) ---------- */
+.reviews{position:relative;background:var(--cognac);color:var(--paper);padding:clamp(28px,3vw,40px) var(--pad) clamp(56px,7vw,104px);overflow:hidden}
+.reviews :focus-visible{outline-color:var(--paper)}
+.rev-top{display:flex;justify-content:space-between;align-items:baseline;margin-bottom:clamp(48px,7vw,104px)}
+.rev-top .serif{font-size:clamp(1.4rem,2vw,1.9rem);line-height:1}
+.rev-grid{display:grid;gap:40px}
+.rev-main{position:relative;order:-1}
+.rev-rule{border-top:1px solid rgba(244,240,230,.75);padding-top:8px;margin-bottom:clamp(16px,2vw,24px)}
+.rev-main blockquote{position:relative;z-index:1}
+.rev-main blockquote p{font-family:var(--didot);font-size:clamp(2.5rem,6.6vw,7.4rem);line-height:.98;letter-spacing:-.018em;text-align:right;text-wrap:balance}
+.rev-main blockquote footer{margin-top:1.4em;text-align:right}
+.rev-item{border-top:1px solid rgba(244,240,230,.45);padding-top:8px}
+.rev-item .caps{font-size:10px}
+.rev-item .body{text-align:right;margin-top:14px}
+.rev-item .score{font-family:var(--didot);font-size:clamp(3.4rem,5vw,4.6rem);line-height:.9}
+.rev-item .score-t{font-weight:500;font-size:12px;letter-spacing:.14em;text-transform:uppercase;line-height:1.45;margin-top:10px}
+.rev-item blockquote p{font-family:var(--didot);font-size:clamp(1.45rem,1.9vw,1.8rem);line-height:1.12}
+.rev-item blockquote footer{margin-top:10px;font-weight:500;font-size:11px;letter-spacing:.18em;text-transform:uppercase}
+.rev-item + .rev-item{margin-top:36px}
+
+/* ---------- 09 location (Shatter window) ---------- */
+.visit{display:grid;gap:clamp(32px,4vw,64px);padding:clamp(64px,8vw,120px) var(--pad)}
+.window{position:relative;margin:0;overflow:hidden;background:#222}
+.window img{width:100%;aspect-ratio:4/5;object-fit:cover;object-position:50% 50%}
+/* the photo stays sharp; a soft shade at the foot only, so the window lettering reads */
+.glass{
+  position:absolute;inset:0;
+  background:linear-gradient(0deg,rgba(14,12,10,.8) 0%,rgba(14,12,10,.55) 42%,rgba(14,12,10,0) 76%);
+}
+.lettering{
+  position:absolute;left:clamp(18px,6%,56px);right:12px;bottom:clamp(20px,6%,60px);
+  color:#f7f4ee;font-weight:400;text-transform:uppercase;
+  font-size:clamp(15px,1.9vw,24px);line-height:1.3;letter-spacing:.015em;
+  text-shadow:0 0 18px rgba(0,0,0,.35);
+}
+.lettering .brand{width:7.6em;margin-bottom:1.25em}
+.lettering dl{display:grid;grid-template-columns:auto 1fr;column-gap:1.05em;row-gap:.42em}
+.lettering dt,.lettering dd{white-space:nowrap}
+.lettering .addr{margin-top:1.3em;letter-spacing:.03em}
+.visit-info{align-self:end}
+.visit-info h2{font-family:var(--didot);font-size:clamp(2.2rem,4.4vw,4rem);line-height:1;letter-spacing:-.01em;margin:16px 0 12px}
+.visit-info p{font-size:16px;max-width:34ch}
+.visit-info .maps{display:inline-block;margin-top:22px;font-weight:500;border-bottom:1px solid var(--ink);padding-bottom:2px;transition:color .3s,border-color .3s}
+.visit-info .maps:hover{color:var(--cognac);border-color:var(--cognac)}
+.visit-info .interior{margin-top:clamp(36px,4vw,56px);padding-top:12px;border-top:var(--hair);font-size:14px;color:#3a3530}
+
+/* ---------- 10 footer (Âpre) ---------- */
+.foot{background:var(--ink);color:var(--paper);padding:clamp(28px,3vw,40px) var(--pad) clamp(28px,3vw,40px)}
+.foot :focus-visible{outline-color:var(--paper)}
+.foot-top{display:flex;justify-content:flex-end;border-top:1px solid rgba(244,240,230,.4);padding-top:8px;margin-bottom:clamp(40px,6vw,96px)}
+.foot-grid{display:grid;gap:clamp(36px,4vw,56px);align-items:start}
+.foot .logo-big{width:100%}
+.foot-info .caps{font-size:10px;margin-bottom:10px}
+.foot-rows li{display:flex;justify-content:space-between;gap:1rem;border-top:1px solid rgba(244,240,230,.35);padding:7px 0;font-size:12px;letter-spacing:.06em;text-transform:uppercase}
+.foot-rows li:last-child{border-bottom:1px solid rgba(244,240,230,.35)}
+.foot-rows span:last-child{text-align:right;font-variant-numeric:tabular-nums}
+.foot-rows a{border-bottom:1px solid transparent}
+.foot-rows a:hover{border-color:currentColor}
+.foot-info .foot-rows + .caps{margin-top:28px}
+.foot-bottom{margin-top:clamp(40px,6vw,96px);border-top:1px solid rgba(244,240,230,.4);padding-top:8px;text-align:right;font-size:12px;letter-spacing:.04em}
+
+/* ---------- 11 phone bar ---------- */
+.phonebar{display:none}
+@media (max-width:759.98px){
+  body{padding-bottom:calc(52px + env(safe-area-inset-bottom))}
+  html{scroll-padding-bottom:calc(52px + env(safe-area-inset-bottom))}
+  .cover-cta,.top .book{display:none}
+  .phonebar{
+    display:flex;align-items:center;justify-content:center;
+    position:fixed;left:0;right:0;bottom:0;z-index:50;
+    height:calc(52px + env(safe-area-inset-bottom));padding-bottom:env(safe-area-inset-bottom);
+    background:var(--paper);color:var(--ink);border-top:1px solid var(--ink);
+    font-weight:500;font-size:15px;letter-spacing:.02em;
+  }
+  .phonebar:focus-visible{outline-offset:-4px}
+}
+
+/* ---------- ≥ 760px ---------- */
+@media (min-width:760px){
+  .top{padding-top:26px}
+  .top .brand{width:92px}
+  .cover .kicker{font-size:12px}
+  .toc-head{grid-template-columns:minmax(0,5fr) minmax(0,7fr);column-gap:32px;align-items:end}
+  .toc-head .toc-left{display:grid;gap:22px}
+  .toc-grid{grid-template-columns:minmax(0,7fr) minmax(0,5fr);column-gap:28px;align-items:stretch}
+  .toc-grid > div{display:flex;flex-direction:column;justify-content:space-between}
+  .toc-photo{min-height:420px}
+  .toc-photo img{position:absolute;inset:0;height:100%;aspect-ratio:auto;min-height:420px}
+  .toc-cols{grid-template-columns:repeat(3,minmax(0,1fr));border-bottom:var(--hair)}
+  .toc-col{border-bottom:0;padding:16px 18px 22px;border-left:var(--hair)}
+  .toc-col:first-child{border-left:0;padding-left:0}
+  .toc-col:last-child{padding-right:0}
+  .team{grid-template-columns:1fr 1fr}
+  .spread-photo{aspect-ratio:auto;min-height:clamp(640px,100svh,1000px)}
+  .spread-cap{display:block}
+  .spread-cols{grid-template-columns:1fr 1fr;column-gap:clamp(22px,2.6vw,40px)}
+  .rev-grid{grid-template-columns:minmax(0,1fr) minmax(0,2.7fr) minmax(0,1fr);column-gap:clamp(24px,2.6vw,40px);align-items:start}
+  .rev-main{order:0}
+  .rev-side-r{grid-column:3}
+  .visit{grid-template-columns:minmax(0,7fr) minmax(0,5fr)}
+  .window img{aspect-ratio:auto;height:min(92svh,940px);min-height:620px}
+  .foot-grid{grid-template-columns:minmax(0,1.75fr) minmax(0,1fr);column-gap:clamp(40px,5vw,96px)}
+}
+
+/* ---------- ≥ 900px ---------- */
+@media (min-width:900px){
+  .cover::after{
+    background:
+      linear-gradient(90deg,rgba(17,17,17,.74) 0%,rgba(17,17,17,.48) 26%,rgba(17,17,17,.2) 35%,rgba(17,17,17,0) 45%),
+      linear-gradient(180deg,rgba(17,17,17,.24) 0%,rgba(17,17,17,0) 16%,rgba(17,17,17,0) 78%,rgba(17,17,17,.42) 100%);
+  }
+  .cover-text{
+    left:var(--pad);right:auto;top:50%;transform:translateY(-50%);
+    width:min(30vw,420px);padding:0;text-align:left;
+  }
+  .cover h1{font-size:clamp(2rem,3.6vw,3.6rem)}
+}
+
+/* ---------- ≥ 1100px ---------- */
+@media (min-width:1100px){
+  .menu{
+    display:grid;
+    grid-template-columns:minmax(0,1fr) minmax(0,26rem);
+    column-gap:clamp(40px,6vw,110px);
+    grid-template-rows:auto 1fr;
+  }
+  .menu-heads{
+    grid-column:1;grid-row:1;
+    text-align:left;font-size:clamp(2rem,3.2vw,3.6rem);
+    margin-bottom:32px;
+  }
+  .menu-heads span{display:inline}
+  .menu-heads span + span{margin:0}
+  .menu-col{grid-column:2;grid-row:1 / 3;margin:0;max-width:none}
+  .menu-rule{margin-left:0}
+  .menu-pattern{
+    grid-column:1;grid-row:2;
+    position:static;width:100%;height:100%;min-height:0;margin:0;
+    overflow:hidden;contain:size;
+  }
+}
+
+@media (prefers-reduced-motion:reduce){
+  *,*::before,*::after{transition:none!important;animation:none!important}
+}
+</style>
+</head>
+<body>
+<a class="skip caps" href="#continut">Sari la conținut</a>
+
+<!-- shared lettering: MVM, sliced through the middle, halves shifted in opposite directions -->
+<svg width="0" height="0" style="position:absolute" aria-hidden="true" focusable="false">
+  <defs>
+    <clipPath id="mvm-top" clipPathUnits="userSpaceOnUse"><rect x="-20" y="-5" width="340" height="55"/></clipPath>
+    <clipPath id="mvm-bot" clipPathUnits="userSpaceOnUse"><rect x="-20" y="50" width="340" height="55"/></clipPath>
+    <path id="mvm-m" d="M0 100V0h20l25 64L70 0h20v100H74V30L53 86H37L16 30v70z"/>
+    <path id="mvm-v" d="M0 0h17l23 76L63 0h17L49 100H31z"/>
+    <g id="mvm-art" fill="currentColor">
+      <g clip-path="url(#mvm-top)">
+        <use href="#mvm-m" x="-6"/>
+        <use href="#mvm-v" x="99"/>
+        <use href="#mvm-m" x="194"/>
+      </g>
+      <g clip-path="url(#mvm-bot)">
+        <use href="#mvm-m" x="6"/>
+        <use href="#mvm-v" x="111"/>
+        <use href="#mvm-m" x="206"/>
+      </g>
+    </g>
+  </defs>
+</svg>
+
+<header class="top caps" id="top">
+  <a class="brand" href="#top" aria-label="MVM Barbershop, începutul paginii">
+    <svg class="logo" viewBox="-10 0 310 100" aria-hidden="true" focusable="false"><use href="#mvm-art"/></svg>
+  </a>
+  <a class="book" href="https://mero.ro/p/mvm-barbershop">Programează-te</a>
+</header>
+
+<main id="continut">
+
+  <!-- 02 COVER -->
+  <section class="cover" id="coperta" aria-labelledby="cover-title">
+    <canvas class="chair-canvas" aria-hidden="true"></canvas>
+    <img class="chair-poster" src="frames/f183.webp" width="1220" height="720" alt="Client tuns proaspăt, așezat cu fața spre noi pe un scaun de frizerie negru, în salon">
+    <div class="cover-text">
+      <h1 id="cover-title"><span class="l1">Nu ești gras,</span> <span class="l2">ești doar tuns greșit.</span></h1>
+      <p class="kicker caps">Specialiști în forma feței — Titan, București</p>
+    </div>
+    <p class="chair-cue caps" aria-hidden="true">Derulează ↓</p>
+    <a class="cover-cta caps" href="https://mero.ro/p/mvm-barbershop">Programează-te pe Mero</a>
+  </section>
+
+  <!-- 03 BAND -->
+  <div class="band" role="marquee" aria-label="Specialiști în forma feței · Titan · 4,99 din 874 de recenzii">
+    <div class="band-track" aria-hidden="true">
+      <span>Specialiști în forma feței · Titan · 4,99 din 874 de recenzii · Specialiști în forma feței · Titan · 4,99 din 874 de recenzii · Specialiști în forma feței · Titan · 4,99 din 874 de recenzii ·</span>
+      <span>Specialiști în forma feței · Titan · 4,99 din 874 de recenzii · Specialiști în forma feței · Titan · 4,99 din 874 de recenzii · Specialiști în forma feței · Titan · 4,99 din 874 de recenzii ·</span>
+    </div>
+  </div>
+
+  <!-- 04 FORMA FETEI — contents page -->
+  <section class="toc" id="forma" aria-labelledby="forma-title">
+    <header class="toc-head">
+      <div class="toc-left">
+        <p class="toc-mast">MVM</p>
+        <p class="toc-date">Cum lucrăm • <b>Patru pași, de la privire la styling</b></p>
+      </div>
+      <h2 id="forma-title">Forma feței, înainte de foarfecă</h2>
+    </header>
+
+    <div class="toc-grid">
+      <figure class="toc-photo">
+        <img class="photo" src="img/4.jpg" width="700" height="1050" alt="Prim-plan: mâna frizerului ține părul de sus, mașina conturează linia fade-ului deasupra urechii">
+        <span class="toc-num" aria-hidden="true">01</span>
+      </figure>
+
+      <div>
+        <article class="toc-lead">
+          <h3><span class="vh">01. </span>Citim forma feței</h3>
+          <p>Oval, rotund, pătrat sau alungit. Înainte să pornească mașina, ne uităm atent la proporțiile tale.</p>
+          <p class="caps">Din față și din profil</p>
+        </article>
+        <div class="toc-index">
+          <ul class="toc-index-wrap" aria-label="Formele feței">
+            <li><strong>Oval</strong><span class="n">1.1</span><span class="d">Proporții echilibrate, bărbia puțin mai îngustă decât fruntea</span></li>
+            <li><strong>Rotund</strong><span class="n">1.2</span><span class="d">Lungimea și lățimea apropiate, contururi moi</span></li>
+            <li><strong>Pătrat</strong><span class="n">1.3</span><span class="d">Maxilar marcat, fruntea și bărbia la fel de late</span></li>
+            <li><strong>Alungit</strong><span class="n">1.4</span><span class="d">Fața vizibil mai lungă decât lată</span></li>
+          </ul>
+        </div>
+      </div>
+    </div>
+
+    <div class="toc-cols">
+      <article class="toc-col">
+        <p class="big" aria-hidden="true">02</p>
+        <h3><span class="vh">02. </span>Alegem linia fade-ului</h3>
+        <p>Cât de jos pornește degradeul și cât de sus urcă se hotărăște după forma feței.</p>
+        <p class="caps">Skin · Taper · Low · Mid · High · Burst</p>
+      </article>
+      <article class="toc-col">
+        <p class="big" aria-hidden="true">03</p>
+        <h3><span class="vh">03. </span>Echilibrăm volumul de sus</h3>
+        <p>Lungimea de sus corectează proporțiile: o față rotundă primește înălțime, una alungită, mai puțin volum.</p>
+        <p class="caps">Crop · Mullet · clasic</p>
+      </article>
+      <article class="toc-col">
+        <p class="big" aria-hidden="true">04</p>
+        <h3><span class="vh">04. </span>Finisăm și coafăm</h3>
+        <p>Contur curat, barba aliniată dacă o porți, apoi styling. Pleci cu tunsoarea gata aranjată.</p>
+        <p class="caps">Contur · barbă · styling</p>
+      </article>
+    </div>
+  </section>
+
+  <!-- 05 PRICES — minimal menu -->
+  <section class="menu" id="preturi" aria-labelledby="preturi-title">
+    <h2 class="menu-heads" id="preturi-title"><span>Prețuri</span> <span>și timp pe scaun</span></h2>
+
+    <div class="menu-col">
+      <div class="menu-rule" aria-hidden="true"></div>
+      <p class="menu-mark">MVM Barbershop</p>
+      <div class="menu-rule" aria-hidden="true"></div>
+      <p class="menu-note">*programare online pe Mero</p>
+
+      <ul class="menu-list">
+        <li><span class="name">Tuns modern</span><span class="det">Skin, Taper, Low, Mid, High, Burst Fade, Mullet, Crop</span><span class="tp">45 min — 50 lei</span></li>
+        <li><span class="name">Tuns clasic</span><span class="tp">30 min — 40 lei</span></li>
+        <li><span class="name">Tuns barbă</span><span class="tp">20 min — 35 lei</span></li>
+        <li><span class="name">Tuns + barbă</span><span class="tp">55 min — 70 lei</span></li>
+        <li><span class="name">Tuns + spălat + styling</span><span class="tp">45–50 min — 60 lei</span></li>
+        <li><span class="name">Tuns premium</span><span class="det">Spălat, tuns, contur barbă, styling</span><span class="tp">55 min–1 h — 80 lei</span></li>
+      </ul>
+      <p class="menu-side" aria-hidden="true">Skin | Taper | Low | Mid | High | Burst | Mullet | Crop</p>
+    </div>
+
+    <div class="menu-pattern" aria-hidden="true">
+      <svg preserveAspectRatio="xMinYMin slice" viewBox="0 0 900 700">
+        <defs>
+          <!-- clean half-drop repeat: every V sits in its own cell, 12px clear on all sides, no overlaps -->
+          <pattern id="vpat" width="44" height="88" patternUnits="userSpaceOnUse">
+            <g fill="none" stroke="currentColor" stroke-width="1">
+              <path d="M6.5 6.5h9l6.5 20 6.5-20h9l-11 31h-9z"/>
+              <path d="M28.5 50.5h9l6.5 20 6.5-20h9l-11 31h-9z"/>
+              <path d="M-15.5 50.5h9l6.5 20 6.5-20h9l-11 31h-9z"/>
+            </g>
+          </pattern>
+        </defs>
+        <rect width="900" height="700" fill="url(#vpat)"/>
+      </svg>
+    </div>
+  </section>
+
+  <!-- 08 CTA #2 -->
+  <div class="cta">
+    <p class="cta-meta caps"><span>Alegi frizerul și ora</span><span>Mero</span></p>
+    <a class="cta-link" href="https://mero.ro/p/mvm-barbershop" aria-label="Programează-te pe Mero">PROGRAMEAZĂ-TE →</a>
+  </div>
+
+  <!-- 06 TEAM — magazine spread -->
+  <section class="team" id="echipa" aria-labelledby="echipa-title">
+    <figure class="spread-photo">
+      <img class="photo" src="img/2.jpg" width="700" height="931" alt="Frizer concentrat lucrând cu pieptenele la volumul de sus al unui client">
+      <figcaption class="spread-title">
+        <p class="caps">Fondator</p>
+        <p class="nm"><span>Matei</span><span>Vasile</span></p>
+        <p class="lines">4,99 pe Mero · 350 de recenzii</p>
+      </figcaption>
+      <p class="spread-cap">Fotografie provizorie.</p>
+    </figure>
+
+    <div class="spread-text">
+      <h2 class="run caps" id="echipa-title">MVM • <em>Echipa</em></h2>
+      <div class="bar" aria-hidden="true"></div>
+      <p class="stand">Matei Vasile a fondat MVM în Titan. Lângă el lucrează Răzvan Pîslaru, David Hamedizad și încă șase frizeri, toți cu aceeași regulă: întâi forma feței, apoi foarfeca.</p>
+      <p class="byline caps">Note de pe Mero</p>
+
+      <div class="spread-cols">
+        <div>
+          <p class="subhead">Frizeri</p>
+          <article class="barber">
+            <h3>Răzvan Pîslaru</h3>
+            <p>Frizer<br>5,00 pe Mero<br>179 de recenzii</p>
+          </article>
+          <article class="barber">
+            <h3>David Hamedizad</h3>
+            <p>Frizer<br>5,00 pe Mero<br>345 de recenzii</p>
+          </article>
+          <p class="more">și încă șase frizeri în echipă</p>
+        </div>
+        <div>
+          <p class="subhead">Pe Mero</p>
+          <p class="drop">Programările se fac pe Mero, unde fiecare frizer are profilul și notele lui. Cifrele de pe această pagină sunt luate de acolo: MVM are 4,99 din 874 de recenzii.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 07 REVIEWS — solid field -->
+  <section class="reviews" id="recenzii" aria-labelledby="recenzii-title">
+    <div class="rev-top">
+      <h2 class="serif" id="recenzii-title">Recenzii</h2>
+      <p class="caps">Mero</p>
+    </div>
+
+    <div class="rev-grid">
+      <div class="rev-side-l">
+        <div class="rev-item">
+          <p class="caps">Mero</p>
+          <div class="body">
+            <p class="score">4,99</p>
+            <p class="score-t">din 874 de recenzii pe Mero</p>
+          </div>
+        </div>
+      </div>
+
+      <div class="rev-main">
+        <p class="rev-rule caps">Recenzie pe Mero</p>
+        <blockquote>
+          <p>„M-a făcut fix cum am cerut. Foarte curat în salon.”</p>
+          <footer class="caps">— Teo C.</footer>
+        </blockquote>
+      </div>
+
+      <div class="rev-side-r">
+        <div class="rev-item">
+          <p class="caps">Recenzie</p>
+          <blockquote class="body">
+            <p>„Cel mai bun frizer, recomand”</p>
+            <footer>— David C.</footer>
+          </blockquote>
+        </div>
+        <div class="rev-item">
+          <p class="caps">Recenzie</p>
+          <blockquote class="body">
+            <p>„Valoare, talent și profesionalism”</p>
+            <footer>— Maario C.</footer>
+          </blockquote>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 09 LOCATION + HOURS — window lettering -->
+  <section class="visit" id="locatie" aria-labelledby="locatie-title">
+    <figure class="window">
+      <img class="photo" src="img/3.jpg" width="700" height="875" alt="Interiorul salonului: doi frizeri lucrează la scaune, cu oglinzi și lumini calde pe fundal">
+      <figcaption class="glass">
+        <div class="lettering">
+          <svg class="logo brand" viewBox="-10 0 310 100" role="img" aria-label="MVM"><use href="#mvm-art"/></svg>
+          <dl aria-label="Program">
+            <dt>Luni, Vineri</dt><dd>10:30 – 20:30</dd>
+            <dt>Marți – Joi</dt><dd>10:30 – 22:00</dd>
+            <dt>Sâmbătă</dt><dd>12:30 – 19:30</dd>
+            <dt>Duminică</dt><dd>12:30 – 18:30</dd>
+          </dl>
+          <p class="addr">Str. Liviu Rebreanu 29A</p>
+        </div>
+      </figcaption>
+    </figure>
+
+    <div class="visit-info">
+      <p class="caps">Locație și program</p>
+      <h2 id="locatie-title">Str. Liviu Rebreanu 29A</h2>
+      <p>Sector 3, București — Titan.</p>
+      <a class="maps" href="https://maps.google.com/?q=Str.+Liviu+Rebreanu+29A+Bucuresti">Deschide în Google Maps →</a>
+      <p class="interior">Interior semnat de Apollo Design Studio: tavan negru mat, pereți din microciment, piele coniac.</p>
+    </div>
+  </section>
+
+  <!-- 08 CTA #3 -->
+  <div class="cta">
+    <p class="cta-meta caps"><span>Te așteptăm în Titan</span><span>Mero</span></p>
+    <a class="cta-link" href="https://mero.ro/p/mvm-barbershop" aria-label="Programează-te pe Mero">PROGRAMEAZĂ-TE →</a>
+  </div>
+
+</main>
+
+<!-- 10 FOOTER -->
+<footer class="foot">
+  <div class="foot-top caps"><span>MVM Barbershop</span></div>
+  <div class="foot-grid">
+    <svg class="logo logo-big" viewBox="-10 0 310 100" role="img" aria-label="MVM"><use href="#mvm-art"/></svg>
+    <div class="foot-info">
+      <p class="caps">Program</p>
+      <ul class="foot-rows">
+        <li><span>Luni, Vineri</span><span>10:30–20:30</span></li>
+        <li><span>Marți–Joi</span><span>10:30–22:00</span></li>
+        <li><span>Sâmbătă</span><span>12:30–19:30</span></li>
+        <li><span>Duminică</span><span>12:30–18:30</span></li>
+      </ul>
+      <p class="caps">Contact</p>
+      <ul class="foot-rows">
+        <li><span>Adresă</span><span>Str. Liviu Rebreanu 29A, Sector 3</span></li>
+        <li><span>Hartă</span><span><a href="https://maps.google.com/?q=Str.+Liviu+Rebreanu+29A+Bucuresti">Google Maps</a></span></li>
+        <li><span>Programări</span><span><a href="https://mero.ro/p/mvm-barbershop">Mero</a></span></li>
+      </ul>
+    </div>
+  </div>
+  <p class="foot-bottom">MVM 1 S.R.L. · Titan, București · Fotografii provizorii</p>
+</footer>
+
+<!-- 11 PHONE BAR -->
+<a class="phonebar" href="https://mero.ro/p/mvm-barbershop">Programează-te pe Mero →</a>
+
+<script src="https://cdn.jsdelivr.net/npm/gsap@3.13.0/dist/gsap.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/gsap@3.13.0/dist/ScrollTrigger.min.js"></script>
+<script>
+/* Cover: the chair turns as you scroll. 183 frames from frames/, drawn on a canvas, pinned while scrubbing. */
+(function () {
+  var root = document.documentElement;
+  var reduce = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+  /* the chair only moves when the visitor scrolls, so it stays on even with reduced motion */
+  if (!window.gsap || !window.ScrollTrigger) { root.classList.remove('js'); root.classList.add('no-anim'); return; }
+  gsap.registerPlugin(ScrollTrigger);
+
+  var COUNT = 183, cover = document.querySelector('.cover'), canvas = cover.querySelector('.chair-canvas');
+  var ctx = canvas.getContext('2d'), frames = [], head = { f: 0 }, shown = -1;
+  function src(i) { return 'frames/f' + String(i + 1).padStart(3, '0') + '.webp'; }
+
+  function size() {
+    var dpr = Math.min(window.devicePixelRatio || 1, 2);
+    canvas.width = Math.round(cover.clientWidth * dpr);
+    canvas.height = Math.round(cover.clientHeight * dpr);
+    shown = -1; draw();
+  }
+  function nearestLoaded(i) {
+    for (var d = 0; d < COUNT; d++) {
+      if (frames[i - d] && frames[i - d].complete && frames[i - d].naturalWidth) return frames[i - d];
+      if (frames[i + d] && frames[i + d].complete && frames[i + d].naturalWidth) return frames[i + d];
+    }
+    return null;
+  }
+  function draw() {
+    var i = Math.round(head.f); if (i === shown) return;
+    var img = nearestLoaded(i); if (!img) return;
+    shown = img === frames[i] ? i : -1;
+    var cw = canvas.width, ch = canvas.height, iw = img.naturalWidth, ih = img.naturalHeight;
+    var k = Math.max(cw / iw, ch / ih);
+    if (ch > cw) k = Math.min(k, cw / (iw * 0.44)); /* phones: keep the whole chair in frame */
+    var w = iw * k, h = ih * k, x = (cw - w) / 2, y = (ch - h) * 0.62;
+    ctx.fillStyle = '#16110d'; ctx.fillRect(0, 0, cw, ch);
+    ctx.drawImage(img, x, y, w, h);
+  }
+
+  for (var i = 0; i < COUNT; i++) {
+    var im = new Image(); im.decoding = 'async'; im.onload = draw;
+    im.src = src(i); frames.push(im);
+  }
+  size(); window.addEventListener('resize', size);
+
+  var l2 = cover.querySelector('.l2'),
+      kicker = cover.querySelector('.kicker'), cta = cover.querySelector('.cover-cta'), cue = cover.querySelector('.chair-cue');
+  gsap.set([l2, kicker, cta], { autoAlpha: 0 });
+  gsap.set(l2, { y: 20 }); gsap.set(cta, { xPercent: -50, x: 0, y: 16 });
+
+  var tl = gsap.timeline({
+    defaults: { ease: 'none' },
+    scrollTrigger: { trigger: cover, start: 'top top', end: '+=420%', pin: true, scrub: 1, anticipatePin: 1 }
+  });
+  tl.to(head, { f: COUNT - 1, duration: 1, onUpdate: draw }, 0)
+    .to(cue, { autoAlpha: 0, duration: 0.08 }, 0.02)
+    .to(l2, { autoAlpha: 1, y: 0, duration: 0.12 }, 0.35)
+    .to(kicker, { autoAlpha: 1, duration: 0.1 }, 0.80)
+    .to(cta, { autoAlpha: 1, y: 0, duration: 0.1 }, 0.88);
+})();
+</script>
+<script>
+/* tap on touch screens: fill the CTA first, then follow the link */
+document.querySelectorAll('.cta-link').forEach(function (a) {
+  a.addEventListener('touchstart', function () { a.classList.add('is-filled'); }, { passive: true });
+});
+</script>
+</body>
+</html>
